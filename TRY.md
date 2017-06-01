@@ -1,12 +1,11 @@
 2. CODE SNIPPET   
    1. Try
 
-Try este o clasa care are un comportament similar cu Optional(din java.utils). Spre deosebire de versiunea TRY{} CATCH{} ,
-aceasta clasa ruleaza o metoda 'run' pe o functie data ca parametru. Daca apelul esueaza cu exceptie, metoda orThrow() va rearunca exceptia folosind o functie lambda de *conversie* a exceptiei , altfel metoda orThrow() returneaza rezultatul functiei parametru.
+Try is a class that has a behavior similar with Option(from java.utils). Unlike the TRY { } CATCH { }, this class runs a 'run' method on a given function as a parameter. If the call fails with exception, the orThrow () method will rethrow the exception using a lambda function to *convert* the exception, otherwise the orThrow () method returns the result of the parameter function.
 
 
 ```java
-// Metoda clasica try-catch    
+// The classic try-catch way    
    public Integer addUser(User user) throws RemoteException {
 	try {
 		return repository.add(user); // throws RepositoryException
@@ -15,10 +14,12 @@ aceasta clasa ruleaza o metoda 'run' pe o functie data ca parametru. Daca apelul
 	}		
 }
 ```
+
+
 ```java
 import Try.*;
 
-// Metoda noua try
+// The new try-catch way
 
 public Integer addUser(User user) throws RemoteException {
 
@@ -26,6 +27,8 @@ public Integer addUser(User user) throws RemoteException {
 		.orThrow(e -> new RemoteException(e.getMessage());
 }
 ```
+
+
 ```java
 public class Try<T, E extends Throwable> {
 
