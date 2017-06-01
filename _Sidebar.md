@@ -4,6 +4,6 @@
   * [The TRY](https://github.com/MihaiStanusoiu/ISS-Project/wiki/TRY)
 * **Network**
   * [PermissionChecker](https://github.com/MihaiStanusoiu/ISS-Project/wiki/Permission-Checker)
-* Client
+* **Client**
   * [Context](https://github.com/MihaiStanusoiu/ISS-Project/wiki/Context)
-* Server
+* **Server**
