@@ -21,3 +21,6 @@ public PermissionChecker<T> isAllowed(UserEntity user) {
 The **isAllowed()** method is a clear example of the builder pattern, returning the entity itself after it has set his own attribute (active) to user.
 
 You can see its implementation [here](https://github.com/MihaiStanusoiu/ISS-Project/blob/develop/org.confery.model/src/main/java/checker/PermissionChecker.java)
+
+
+![Checker_package](https://www.dropbox.com/s/0h2rqns86jv238d/checker.png?dl=0)
