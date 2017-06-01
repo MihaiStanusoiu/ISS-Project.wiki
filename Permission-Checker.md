@@ -1,4 +1,4 @@
-used in [GenericManager](https://github.com/MihaiStanusoiu/ISS-Project/blob/master/org.confery.network/src/main/java/manager/GenericManager.java)
+used in [GenericManager](https://github.com/MihaiStanusoiu/ISS-Project/blob/develop/org.confery.network/src/main/java/manager/GenericManager.java)
 
 **Permission checker** is a complex way to determine which operation is permitted for each user entity. The operation is represented by a BiFunction (a functional interface which has a two parameter function, the _User Entity_ and the _database user_,that returns the type _Bool_ and throws the exception _E_. You can see its implementation [here](https://github.com/MihaiStanusoiu/ISS-Project/blob/master/org.confery.model/src/main/java/function/ThrowBiFunction.java) ).
 ```
