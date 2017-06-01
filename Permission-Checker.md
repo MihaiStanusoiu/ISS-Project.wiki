@@ -9,9 +9,9 @@ The concept solves the problem of identifying which role every user has, and the
 
 Example:
 ```java
- basedOn(checker.isAllowed(active).toDelete().theObject(element);
+checker.isAllowed(active).toDelete().theObject(element);
 ```
-Where: **basedOn** is a method from [Conditional](https://github.com/MihaiStanusoiu/ISS-Project/blob/master/org.confery.model/src/main/java/utils/Conditional.java), **checker** is the protected concept described above, **active** is the current UserEntity, **toDelete()** is the operation in question and **element** is the object to be deleted.
+Where: **checker** is the protected concept described above, **active** is the current UserEntity, **toDelete()** is the operation in question and **element** is the object to be deleted.
 As you can see the code is easier to read thanks to the implementation.
 
 You can see its implementation [here](https://github.com/MihaiStanusoiu/ISS-Project/blob/develop/org.confery.model/src/main/java/checker/PermissionChecker.java)
