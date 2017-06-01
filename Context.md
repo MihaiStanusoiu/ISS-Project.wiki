@@ -11,3 +11,5 @@ public Controller(){
 }
 ```
 The concept helps avoid repeated code by changing the visibility of the fxml elements in the same controller, depending on the UserType given at a certain point. 
+
+You can see its implementation [here](https://github.com/MihaiStanusoiu/ISS-Project/blob/develop/org.confery.client/src/main/java/context/CoreContext.java)
