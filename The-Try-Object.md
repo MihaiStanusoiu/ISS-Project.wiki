@@ -28,7 +28,8 @@ import Try.*;
 
 // The NEW Way
 public Integer addUser(User user) throws RemoteException {
-    return run(repository::add, user).orThrow(exception -> new RemoteException(exception.getMessage());
+    return run(repository::add, user)
+                .orThrow(exception -> new RemoteException(exception.getMessage());
 }
 ```
 
@@ -52,14 +53,17 @@ We don't like `static` objects, but this one was an exception from our rule, due
 
 ```java
 Logger logger = Logger.getLogger(ControllerAddSubmissionView.class);
-SimpleMethod<RemoteException> handler = exception -> logger.error(exception.getCause());
-TagService tagService = runFunction(collectionService::tagService).orHandle(handler);
+SimpleMethod<RemoteException> handler = exception -> 
+                 logger.error(exception.getCause());
+TagService tagService = runFunction(collectionService::tagService)
+                 .orHandle(handler);
 ```
 ```java
 runMethod(conferenceService::update, conference, update).orHandle(handler);
 ```
 ```java
-Integer id = runFunction(submissionService::add, getCurrentSubmission()).orHandle(handler);
+Integer id = runFunction(submissionService::add, getCurrentSubmission())
+                 .orHandle(handler);
 ```
 
 ```java
