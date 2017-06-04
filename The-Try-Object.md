@@ -6,7 +6,9 @@ The try object is one of our main experiments with this project. At some point w
 
 Well ... we created a lot of dependencies between this object and our core-code, but we consider this object to be a part of our internal framework. We control everything about this object and the price of dependency between this class and the rest of the project really paid off especially in the front-end.
  
-NOTE: We don't recommend using something similar in a `real` product, this object it's just a helper for us to increases the speed of the app's development.  
+NOTE: We don't recommend using something similar in a `real` product, this object it's just a helper for us to increases the speed of the app's development.
+
+
 
 
 ```java
@@ -46,3 +48,30 @@ We don't like `static` objects, but this one was an exception from our rule, due
 | `orHandle(SimpleMethod<X> handler) `       | Handles an exception by applying a simple method                |
 | `or(T other)`                              | Returns a default if the original function had thrown an exception |
 
+### Usage
+
+```java
+    Logger logger = Logger.getLogger(ControllerAddSubmissionView.class);
+    SimpleMethod<RemoteException> handler = exception -> logger.error(exception.getCause());
+    TagService tagService = runFunction(collectionService::tagService).orHandle(handler);
+```
+```java
+    runMethod(conferenceService::update, conference, update).orHandle(handler);
+```
+```java
+    Integer id = runFunction(submissionService::add, getCurrentSubmission()).orHandle(handler);
+```
+
+```java
+    @Override
+    public void update(T element, T with) throws SystemException {
+        // You don't have to convert the exception if you don't want to.
+        runFunction(validator::validate, with).orThrow(exception -> exception);
+        Session session = loader.getFactory().openSession();
+        with.setId(element.getId());
+        session.beginTransaction();
+        session.update(with);
+        session.getTransaction().commit();
+        session.close();
+    }
+```
