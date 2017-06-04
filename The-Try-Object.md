@@ -51,27 +51,27 @@ We don't like `static` objects, but this one was an exception from our rule, due
 ### Usage
 
 ```java
-    Logger logger = Logger.getLogger(ControllerAddSubmissionView.class);
-    SimpleMethod<RemoteException> handler = exception -> logger.error(exception.getCause());
-    TagService tagService = runFunction(collectionService::tagService).orHandle(handler);
+Logger logger = Logger.getLogger(ControllerAddSubmissionView.class);
+SimpleMethod<RemoteException> handler = exception -> logger.error(exception.getCause());
+TagService tagService = runFunction(collectionService::tagService).orHandle(handler);
 ```
 ```java
-    runMethod(conferenceService::update, conference, update).orHandle(handler);
+runMethod(conferenceService::update, conference, update).orHandle(handler);
 ```
 ```java
-    Integer id = runFunction(submissionService::add, getCurrentSubmission()).orHandle(handler);
+Integer id = runFunction(submissionService::add, getCurrentSubmission()).orHandle(handler);
 ```
 
 ```java
-    @Override
-    public void update(T element, T with) throws SystemException {
-        // You don't have to convert the exception if you don't want to.
-        runFunction(validator::validate, with).orThrow(exception -> exception);
-        Session session = loader.getFactory().openSession();
-        with.setId(element.getId());
-        session.beginTransaction();
-        session.update(with);
-        session.getTransaction().commit();
-        session.close();
-    }
+@Override
+public void update(T element, T with) throws SystemException {
+    // You don't have to convert the exception if you don't want to.
+    runFunction(validator::validate, with).orThrow(exception -> exception);
+    Session session = loader.getFactory().openSession();
+    with.setId(element.getId());
+    session.beginTransaction();
+    session.update(with);
+    session.getTransaction().commit();
+    session.close();
+}
 ```
