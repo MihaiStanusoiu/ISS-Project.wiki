@@ -1,5 +1,3 @@
-used in **Network**
-
 ## Introduction
 
 The process of **updating the interface** with the latest information available is one of the core functionalities of the application.
