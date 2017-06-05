@@ -7,7 +7,7 @@ The concept of pagination refers to automatically distributing the items that ne
 
 ## Where do we use it
 
-In **Confery**, generic pagination is used to display data to the user (from Conferences to Editions to Notifications and so on)
+In **Confery**, generic pagination is used to display data to the user (from Conferences to Editions to Notifications and so on).
 
 ## How it works
 
