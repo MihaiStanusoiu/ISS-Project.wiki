@@ -1,6 +1,8 @@
+used in **Services**
+
 ## Introduction
 
-The process of *updating the interface** with the latest information available is one of the core functionalities of the application.
+The process of **updating the interface** with the latest information available is one of the core functionalities of the application.
 
 ## Problem encountered
 
