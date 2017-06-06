@@ -12,7 +12,7 @@ The first problem we encountered in the module was the transformation from the r
 We tried to design an **"Interactor"** object between our Repository and Domain in order to convert the 
 Hibernate's entities into normal objects that are able to be travel between the client device and the server.
  
-This first idea created some problems the application's structure, the _"position"_ in the application's architecture for such an object was incorrect or at least **inconvenient** (due to the limited time we had in order to create the finished product), so we moved the whole concept from the space between our **Repository** and **Domain**, to the end of the module, between the **Service** and the **Model**.
+This first idea created some problems in the application's structure: the _"position"_ in the application's architecture for such an object was incorrect or at least **inconvenient** (due to the limited time we had in order to create the finished product), so we moved the whole concept from the space between our **Repository** and **Domain**, to the end of the module, between the **Service** and the **Model**.
 
 ### Hibernate 
 
