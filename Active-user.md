@@ -1,6 +1,6 @@
 ## Introduction
 
-The active user refers to the identifier out application uses to determine which client did an action.
+The active user refers to the identifier our application uses to determine which client did an action.
 
 ## Problem encountered
 
